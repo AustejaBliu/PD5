@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">PD5</string>
+
+    <string name="menu_add_note">Sukurti užrašą</string>
+    <string name="menu_delete_note">Ištrinti užrašą</string>
+
+    <string name="title_add_note">Naujas užrašas</string>
+    <string name="title_delete_note">Ištrinti užrašą</string>
+
+    <string name="hint_note_name">Pavadinimas</string>
+    <string name="hint_note_content">Turinys</string>
+    <string name="btn_save_note">Išsaugoti</string>
+    <string name="btn_delete_note">Ištrinti</string>
+    <string name="label_select_note">Pasirinkite užrašą:</string>
+
+    <string name="msg_empty_list">Užrašų dar nėra. Sukurkite pirmąjį per meniu.</string>
+    <string name="msg_no_notes_to_delete">Nėra užrašų, kuriuos būtų galima ištrinti.</string>
+    <string name="msg_note_saved">Užrašas išsaugotas</string>
+    <string name="msg_note_deleted">Užrašas ištrintas</string>
+
+    <string name="error_name_empty">Įveskite pavadinimą</string>
+    <string name="error_name_too_long">Pavadinimas negali būti ilgesnis nei %1$d simbolių</string>
+    <string name="error_name_exists">Užrašas tokiu pavadinimu jau egzistuoja</string>
+    <string name="error_content_empty">Įveskite turinį</string>
+    <string name="error_content_too_long">Turinys negali būti ilgesnis nei %1$d simbolių</string>
+</resources>

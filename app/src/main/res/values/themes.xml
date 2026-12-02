@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.PD5" parent="Theme.Material3.DayNight">
+        <item name="android:fitsSystemWindows">true</item>
+    </style>
+
+    <style name="Theme.PD5" parent="Base.Theme.PD5" />
+</resources>
